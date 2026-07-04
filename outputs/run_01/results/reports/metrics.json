@@ -1,0 +1,88 @@
+{
+  "dataset": "CIFAR-10",
+  "timestamp": "2026-07-03T20:36:35.655117",
+  "test_accuracy": 0.9132000000000001,
+  "best_val_accuracy": 0.9183,
+  "num_epochs": 109,
+  "num_predictions": 10000,
+  "num_classes": 10,
+  "duration_seconds": 15252.626615047455,
+  "duration_formatted": "04:14:12",
+  "start_time": "2026-07-03T16:22:05.188138",
+  "end_time": "2026-07-03T20:36:17.814753",
+  "per_class_metrics": {
+    "0": {
+      "precision": 0.9311408016443987,
+      "recall": 0.906,
+      "f1_score": 0.9183983781044095,
+      "support": 1000
+    },
+    "1": {
+      "precision": 0.9528023598820059,
+      "recall": 0.969,
+      "f1_score": 0.9608329201784829,
+      "support": 1000
+    },
+    "2": {
+      "precision": 0.8560677328316086,
+      "recall": 0.91,
+      "f1_score": 0.8822103732428502,
+      "support": 1000
+    },
+    "3": {
+      "precision": 0.8235887096774194,
+      "recall": 0.817,
+      "f1_score": 0.820281124497992,
+      "support": 1000
+    },
+    "4": {
+      "precision": 0.8858230256898192,
+      "recall": 0.931,
+      "f1_score": 0.9078498293515358,
+      "support": 1000
+    },
+    "5": {
+      "precision": 0.8746208291203236,
+      "recall": 0.865,
+      "f1_score": 0.8697838109602816,
+      "support": 1000
+    },
+    "6": {
+      "precision": 0.938508064516129,
+      "recall": 0.931,
+      "f1_score": 0.9347389558232931,
+      "support": 1000
+    },
+    "7": {
+      "precision": 0.9702444208289054,
+      "recall": 0.913,
+      "f1_score": 0.9407521895929933,
+      "support": 1000
+    },
+    "8": {
+      "precision": 0.9500499500499501,
+      "recall": 0.951,
+      "f1_score": 0.9505247376311844,
+      "support": 1000
+    },
+    "9": {
+      "precision": 0.9571865443425076,
+      "recall": 0.939,
+      "f1_score": 0.9480060575466935,
+      "support": 1000
+    }
+  },
+  "macro_precision": 0.9140032438583067,
+  "macro_recall": 0.9132,
+  "macro_f1": 0.9133378376929716,
+  "weighted_f1": 0.9133378376929717,
+  "balanced_accuracy": 0.9132,
+  "model_params": {
+    "architecture": "WideResNet-28-8",
+    "depth": 28,
+    "widen_factor": 8,
+    "dropout_rate": 0.3,
+    "num_classes": 10,
+    "input_size": "32x32"
+  }
+}

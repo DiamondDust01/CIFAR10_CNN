@@ -1,0 +1,183 @@
+
+        <!DOCTYPE html>
+        <html lang="pt-BR">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Relatório de Treinamento - CIFAR-10</title>
+            <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    margin: 0;
+                    padding: 20px;
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    min-height: 100vh;
+                }
+                .container {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    background: white;
+                    border-radius: 10px;
+                    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+                    padding: 30px;
+                }
+                h1 {
+                    color: #333;
+                    border-bottom: 3px solid #667eea;
+                    padding-bottom: 10px;
+                    text-align: center;
+                }
+                h2 {
+                    color: #667eea;
+                    margin-top: 30px;
+                    border-left: 4px solid #667eea;
+                    padding-left: 10px;
+                }
+                .metrics-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                    gap: 15px;
+                    margin: 20px 0;
+                }
+                .metric-card {
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    color: white;
+                    padding: 15px;
+                    border-radius: 8px;
+                    text-align: center;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                }
+                .metric-card .label {
+                    font-size: 12px;
+                    opacity: 0.9;
+                    margin-bottom: 5px;
+                }
+                .metric-card .value {
+                    font-size: 24px;
+                    font-weight: bold;
+                }
+                .chart {
+                    margin: 30px 0;
+                    border: 1px solid #eee;
+                    border-radius: 8px;
+                    padding: 15px;
+                    background: #f9f9f9;
+                }
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 20px 0;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 12px;
+                    text-align: left;
+                }
+                th {
+                    background: #667eea;
+                    color: white;
+                }
+                tr:nth-child(even) {
+                    background: #f9f9f9;
+                }
+                .timestamp {
+                    color: #666;
+                    font-size: 12px;
+                    text-align: center;
+                    margin-top: 20px;
+                    padding-top: 20px;
+                    border-top: 1px solid #ddd;
+                }
+                .good { color: #27ae60; font-weight: bold; }
+                .warning { color: #f39c12; font-weight: bold; }
+                .bad { color: #e74c3c; font-weight: bold; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>📊 Relatório de Treinamento - CIFAR-10</h1>
+                
+                <h2>📈 Métricas Principais</h2>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="label">Acurácia Teste</div>
+                        <div class="value">91.32%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="label">Acurácia Balanceada</div>
+                        <div class="value">91.32%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="label">Épocas</div>
+                        <div class="value">109</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="label">Duração</div>
+                        <div class="value">04:14:12</div>
+                    </div>
+                </div>
+                
+                <h2>⏱️ Informações de Execução</h2>
+                <table>
+                    <tr>
+                        <th>Propriedade</th>
+                        <th>Valor</th>
+                    </tr>
+                    <tr>
+                        <td>Início</td>
+                        <td>2026-07-03T16:22:05.188138</td>
+                    </tr>
+                    <tr>
+                        <td>Fim</td>
+                        <td>2026-07-03T20:36:17.814753</td>
+                    </tr>
+                    <tr>
+                        <td>Duração Total</td>
+                        <td>04:14:12</td>
+                    </tr>
+                    <tr>
+                        <td>Dataset</td>
+                        <td>CIFAR-10</td>
+                    </tr>
+                    <tr>
+                        <td>Número de Predições</td>
+                        <td>10000</td>
+                    </tr>
+                    <tr>
+                        <td>Número de Classes</td>
+                        <td>10</td>
+                    </tr>
+                </table>
+                
+                <h2>📊 Métricas Agregadas</h2>
+                <table>
+                    <tr>
+                        <th>Métrica</th>
+                        <th>Valor</th>
+                    </tr>
+                    <tr>
+                        <td>Macro Precision</td>
+                        <td>0.9140</td>
+                    </tr>
+                    <tr>
+                        <td>Macro Recall</td>
+                        <td>0.9132</td>
+                    </tr>
+                    <tr>
+                        <td>Macro F1-Score</td>
+                        <td>0.9133</td>
+                    </tr>
+                    <tr>
+                        <td>Weighted F1-Score</td>
+                        <td>0.9133</td>
+                    </tr>
+                </table>
+                
+                <div class="timestamp">
+                    Gerado em: 03/07/2026 às 20:36:35
+                </div>
+            </div>
+        </body>
+        </html>
+        

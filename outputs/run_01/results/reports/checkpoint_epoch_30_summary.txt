@@ -1,0 +1,10 @@
+--- Checkpoint Performance Summary ---
+
+Epoch: 30
+Timestamp: 2026-07-03 17:32:12
+------------------------------------
+Validation Accuracy: 0.8687
+Validation Loss:     0.8218
+Best Val Acc (so far): 0.8732
+Current Learning Rate: 1.0e-02
+Epochs without improve: 1

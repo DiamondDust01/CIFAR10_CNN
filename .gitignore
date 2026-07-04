@@ -1,0 +1,12 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Dataset directory downloaded by train.py
+/data/
+
+# Ignore only the large checkpoint files from training runs.
+# The final model, reports, and logs are kept as part of the results.
+/outputs/*/model/checkpoint.pth
+/outputs/*/model/checkpoint.pth.bak
+/outputs/*/model/checkpoint.pth.tmp

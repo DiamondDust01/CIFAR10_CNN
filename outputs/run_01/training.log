@@ -1,0 +1,205 @@
+2026-07-03 16:22:00,437 [INFO] - 🚀 Usando 'forkserver' para multiprocessing. num_workers > 0 é agora mais seguro.
+2026-07-03 16:22:00,437 [INFO] - 📂 Resultados serão salvos em: outputs/cifar10_wrn28_8/run_06
+2026-07-03 16:22:02,930 [INFO] - 🔥 Dispositivo: cuda
+2026-07-03 16:22:02,932 [INFO] - 🧠 GPU: AMD Radeon RX 6600
+2026-07-03 16:22:02,949 [INFO] - Carregando CIFAR‑10...
+2026-07-03 16:22:03,984 [INFO] - Treino: 40000, Validação: 10000, Teste: 10000
+2026-07-03 16:22:04,464 [INFO] - 🚀 Modelo convertido para o formato de memória 'Channels Last'.
+2026-07-03 16:22:04,464 [INFO] - 🚀 Nenhum checkpoint encontrado. Iniciando do zero.
+2026-07-03 16:22:04,464 [INFO] - 🚀 Compilando o modelo com torch.compile() para máxima performance...
+2026-07-03 16:22:05,187 [INFO] - 🚀 Iniciando treino do zero no CIFAR-10 com WRN-28-8 por 150 épocas (base).
+2026-07-03 16:22:05,188 [WARNING] - ⚠️ A primeira época será mais lenta devido à compilação do modelo (torch.compile). Isso é normal e acontece apenas uma vez.
+2026-07-03 16:24:48,622 [INFO] - Ep 1: Train Loss=2.2341 | Val Loss=2.4182, Acc=0.1980 | LR: 8.0e-02 | No-Impr: 0
+2026-07-03 16:24:48,738 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.1980)
+2026-07-03 16:27:13,996 [INFO] - Ep 2: Train Loss=2.1751 | Val Loss=2.3499, Acc=0.2131 | LR: 1.6e-01 | No-Impr: 0
+2026-07-03 16:27:14,165 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.2131)
+2026-07-03 16:29:33,785 [INFO] - Ep 3: Train Loss=2.1496 | Val Loss=1.9432, Acc=0.3375 | LR: 2.4e-01 | No-Impr: 0
+2026-07-03 16:29:33,942 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.3375)
+2026-07-03 16:31:59,358 [INFO] - Ep 4: Train Loss=2.0697 | Val Loss=2.1508, Acc=0.3000 | LR: 3.2e-01 | No-Impr: 0
+2026-07-03 16:34:20,957 [INFO] - Ep 5: Train Loss=2.0137 | Val Loss=3.1324, Acc=0.1838 | LR: 4.0e-01 | No-Impr: 1
+2026-07-03 16:36:43,544 [INFO] - Ep 6: Train Loss=1.9644 | Val Loss=1.7944, Acc=0.3836 | LR: 4.0e-01 | No-Impr: 2
+2026-07-03 16:36:43,719 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.3836)
+2026-07-03 16:39:04,470 [INFO] - Ep 7: Train Loss=1.9697 | Val Loss=2.2452, Acc=0.2470 | LR: 4.0e-01 | No-Impr: 0
+2026-07-03 16:41:23,708 [INFO] - Ep 8: Train Loss=1.8882 | Val Loss=2.2812, Acc=0.3081 | LR: 4.0e-01 | No-Impr: 1
+2026-07-03 16:43:41,739 [INFO] - Ep 9: Train Loss=1.9164 | Val Loss=1.7047, Acc=0.4450 | LR: 4.0e-01 | No-Impr: 2
+2026-07-03 16:43:41,900 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.4450)
+2026-07-03 16:46:00,036 [INFO] - Ep 10: Train Loss=1.8945 | Val Loss=1.9085, Acc=0.3514 | LR: 4.0e-01 | No-Impr: 0
+2026-07-03 16:46:00,237 [INFO] -   -> 💾 Checkpoint salvo na época 10!
+2026-07-03 16:46:00,237 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_10_summary.txt
+2026-07-03 16:48:17,989 [INFO] - Ep 11: Train Loss=1.8051 | Val Loss=1.5149, Acc=0.5536 | LR: 4.0e-01 | No-Impr: 1
+2026-07-03 16:48:18,160 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.5536)
+2026-07-03 16:50:38,649 [INFO] - Ep 12: Train Loss=1.8654 | Val Loss=1.6984, Acc=0.4840 | LR: 4.0e-01 | No-Impr: 0
+2026-07-03 16:52:58,934 [INFO] - Ep 13: Train Loss=1.8453 | Val Loss=1.5717, Acc=0.5008 | LR: 4.0e-01 | No-Impr: 1
+2026-07-03 16:55:18,854 [INFO] - Ep 14: Train Loss=1.8924 | Val Loss=1.6826, Acc=0.4715 | LR: 4.0e-01 | No-Impr: 2
+2026-07-03 16:57:36,852 [INFO] - Ep 15: Train Loss=1.8222 | Val Loss=1.4943, Acc=0.5596 | LR: 4.0e-01 | No-Impr: 3
+2026-07-03 16:57:37,011 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.5596)
+2026-07-03 16:59:55,050 [INFO] - Ep 16: Train Loss=1.0992 | Val Loss=0.9898, Acc=0.7891 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 16:59:55,210 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.7891)
+2026-07-03 17:02:13,302 [INFO] - Ep 17: Train Loss=0.9743 | Val Loss=0.9590, Acc=0.8058 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:02:13,463 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8058)
+2026-07-03 17:04:31,485 [INFO] - Ep 18: Train Loss=0.9373 | Val Loss=0.9323, Acc=0.8181 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:04:31,645 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8181)
+2026-07-03 17:06:49,740 [INFO] - Ep 19: Train Loss=0.9111 | Val Loss=0.9120, Acc=0.8294 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:06:49,902 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8294)
+2026-07-03 17:09:08,085 [INFO] - Ep 20: Train Loss=0.8938 | Val Loss=0.8977, Acc=0.8355 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:09:08,245 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8355)
+2026-07-03 17:09:08,448 [INFO] -   -> 💾 Checkpoint salvo na época 20!
+2026-07-03 17:09:08,448 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_20_summary.txt
+2026-07-03 17:11:26,632 [INFO] - Ep 21: Train Loss=0.8781 | Val Loss=0.8812, Acc=0.8415 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:11:26,793 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8415)
+2026-07-03 17:13:45,016 [INFO] - Ep 22: Train Loss=0.8604 | Val Loss=0.8686, Acc=0.8484 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:13:45,177 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8484)
+2026-07-03 17:16:03,428 [INFO] - Ep 23: Train Loss=0.8472 | Val Loss=0.8635, Acc=0.8517 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:16:03,587 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8517)
+2026-07-03 17:18:21,994 [INFO] - Ep 24: Train Loss=0.8323 | Val Loss=0.8499, Acc=0.8548 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:18:22,157 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8548)
+2026-07-03 17:20:40,321 [INFO] - Ep 25: Train Loss=0.8205 | Val Loss=0.8439, Acc=0.8574 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:20:40,482 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8574)
+2026-07-03 17:22:58,737 [INFO] - Ep 26: Train Loss=0.8070 | Val Loss=0.8310, Acc=0.8635 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:22:58,897 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8635)
+2026-07-03 17:25:16,971 [INFO] - Ep 27: Train Loss=0.7937 | Val Loss=0.8247, Acc=0.8663 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:25:17,130 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8663)
+2026-07-03 17:27:35,359 [INFO] - Ep 28: Train Loss=0.7840 | Val Loss=0.8110, Acc=0.8702 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:27:35,521 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8702)
+2026-07-03 17:29:53,792 [INFO] - Ep 29: Train Loss=0.7707 | Val Loss=0.8128, Acc=0.8732 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:29:53,953 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8732)
+2026-07-03 17:32:12,306 [INFO] - Ep 30: Train Loss=0.7633 | Val Loss=0.8218, Acc=0.8687 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:32:12,519 [INFO] -   -> 💾 Checkpoint salvo na época 30!
+2026-07-03 17:32:12,519 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_30_summary.txt
+2026-07-03 17:34:31,135 [INFO] - Ep 31: Train Loss=0.7505 | Val Loss=0.8079, Acc=0.8737 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 17:34:31,298 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8737)
+2026-07-03 17:36:49,756 [INFO] - Ep 32: Train Loss=0.7372 | Val Loss=0.7880, Acc=0.8785 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:36:49,920 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8785)
+2026-07-03 17:39:08,165 [INFO] - Ep 33: Train Loss=0.7281 | Val Loss=0.7800, Acc=0.8822 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:39:08,326 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8822)
+2026-07-03 17:41:26,517 [INFO] - Ep 34: Train Loss=0.7159 | Val Loss=0.7763, Acc=0.8832 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:41:26,682 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8832)
+2026-07-03 17:43:45,013 [INFO] - Ep 35: Train Loss=0.7064 | Val Loss=0.7759, Acc=0.8862 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:43:45,180 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8862)
+2026-07-03 17:46:03,319 [INFO] - Ep 36: Train Loss=0.7007 | Val Loss=0.7582, Acc=0.8911 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:46:03,482 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8911)
+2026-07-03 17:48:21,797 [INFO] - Ep 37: Train Loss=0.6932 | Val Loss=0.7634, Acc=0.8892 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 17:50:39,953 [INFO] - Ep 38: Train Loss=0.6878 | Val Loss=0.7674, Acc=0.8890 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 17:52:57,867 [INFO] - Ep 39: Train Loss=0.6762 | Val Loss=0.7736, Acc=0.8908 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 17:55:15,854 [INFO] - Ep 40: Train Loss=0.6679 | Val Loss=0.7713, Acc=0.8892 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 17:55:16,078 [INFO] -   -> 💾 Checkpoint salvo na época 40!
+2026-07-03 17:55:16,078 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_40_summary.txt
+2026-07-03 17:57:34,051 [INFO] - Ep 41: Train Loss=0.6631 | Val Loss=0.7510, Acc=0.8968 | LR: 1.0e-02 | No-Impr: 4
+2026-07-03 17:57:34,217 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8968)
+2026-07-03 17:59:52,211 [INFO] - Ep 42: Train Loss=0.6542 | Val Loss=0.7602, Acc=0.8927 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:02:10,166 [INFO] - Ep 43: Train Loss=0.6510 | Val Loss=0.7458, Acc=0.8995 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:02:10,331 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.8995)
+2026-07-03 18:04:28,136 [INFO] - Ep 44: Train Loss=0.6430 | Val Loss=0.7679, Acc=0.8919 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:06:45,996 [INFO] - Ep 45: Train Loss=0.6407 | Val Loss=0.7587, Acc=0.8957 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:09:03,861 [INFO] - Ep 46: Train Loss=0.6326 | Val Loss=0.7453, Acc=0.9053 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 18:09:04,024 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9053)
+2026-07-03 18:11:21,902 [INFO] - Ep 47: Train Loss=0.6245 | Val Loss=0.7627, Acc=0.8983 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:13:39,670 [INFO] - Ep 48: Train Loss=0.6185 | Val Loss=0.7581, Acc=0.8969 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:15:57,591 [INFO] - Ep 49: Train Loss=0.6151 | Val Loss=0.7539, Acc=0.9034 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 18:18:15,362 [INFO] - Ep 50: Train Loss=0.6132 | Val Loss=0.7475, Acc=0.9034 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 18:18:15,587 [INFO] -   -> 💾 Checkpoint salvo na época 50!
+2026-07-03 18:18:15,587 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_50_summary.txt
+2026-07-03 18:20:33,426 [INFO] - Ep 51: Train Loss=0.6057 | Val Loss=0.7448, Acc=0.9076 | LR: 1.0e-02 | No-Impr: 4
+2026-07-03 18:20:33,590 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9076)
+2026-07-03 18:22:51,450 [INFO] - Ep 52: Train Loss=0.5995 | Val Loss=0.7400, Acc=0.9064 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:25:09,418 [INFO] - Ep 53: Train Loss=0.5965 | Val Loss=0.7419, Acc=0.9081 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:25:09,581 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9081)
+2026-07-03 18:27:27,443 [INFO] - Ep 54: Train Loss=0.5906 | Val Loss=0.7558, Acc=0.9036 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:29:45,232 [INFO] - Ep 55: Train Loss=0.5887 | Val Loss=0.7521, Acc=0.9054 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:32:02,968 [INFO] - Ep 56: Train Loss=0.5865 | Val Loss=0.7490, Acc=0.9056 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 18:34:20,724 [INFO] - Ep 57: Train Loss=0.5817 | Val Loss=0.7374, Acc=0.9105 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 18:34:20,888 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9105)
+2026-07-03 18:36:38,691 [INFO] - Ep 58: Train Loss=0.5785 | Val Loss=0.7508, Acc=0.9028 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:38:56,582 [INFO] - Ep 59: Train Loss=0.5759 | Val Loss=0.7503, Acc=0.9050 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:41:14,668 [INFO] - Ep 60: Train Loss=0.5750 | Val Loss=0.7471, Acc=0.9067 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 18:41:14,894 [INFO] -   -> 💾 Checkpoint salvo na época 60!
+2026-07-03 18:41:14,895 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_60_summary.txt
+2026-07-03 18:43:32,966 [INFO] - Ep 61: Train Loss=0.5699 | Val Loss=0.7278, Acc=0.9129 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 18:43:33,130 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9129)
+2026-07-03 18:45:51,039 [INFO] - Ep 62: Train Loss=0.5666 | Val Loss=0.7658, Acc=0.8997 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 18:48:08,835 [INFO] - Ep 63: Train Loss=0.5648 | Val Loss=0.7426, Acc=0.9108 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 18:50:26,786 [INFO] - Ep 64: Train Loss=0.5651 | Val Loss=0.7396, Acc=0.9097 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 18:52:44,500 [INFO] - Ep 65: Train Loss=0.5590 | Val Loss=0.7476, Acc=0.9061 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 18:55:02,217 [INFO] - Ep 66: Train Loss=0.5582 | Val Loss=0.7580, Acc=0.9027 | LR: 1.0e-02 | No-Impr: 4
+2026-07-03 18:57:20,073 [INFO] - Ep 67: Train Loss=0.5582 | Val Loss=0.7382, Acc=0.9107 | LR: 1.0e-02 | No-Impr: 5
+2026-07-03 18:59:37,835 [INFO] - Ep 68: Train Loss=0.5526 | Val Loss=0.7359, Acc=0.9101 | LR: 1.0e-02 | No-Impr: 6
+2026-07-03 19:01:55,894 [INFO] - Ep 69: Train Loss=0.5511 | Val Loss=0.7335, Acc=0.9129 | LR: 1.0e-02 | No-Impr: 7
+2026-07-03 19:04:13,897 [INFO] - Ep 70: Train Loss=0.5496 | Val Loss=0.7418, Acc=0.9117 | LR: 1.0e-02 | No-Impr: 8
+2026-07-03 19:04:14,122 [INFO] -   -> 💾 Checkpoint salvo na época 70!
+2026-07-03 19:04:14,123 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_70_summary.txt
+2026-07-03 19:06:31,990 [INFO] - Ep 71: Train Loss=0.5490 | Val Loss=0.7479, Acc=0.9086 | LR: 1.0e-02 | No-Impr: 9
+2026-07-03 19:08:49,969 [INFO] - Ep 72: Train Loss=0.5466 | Val Loss=0.7333, Acc=0.9135 | LR: 1.0e-02 | No-Impr: 10
+2026-07-03 19:08:50,129 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9135)
+2026-07-03 19:11:08,032 [INFO] - Ep 73: Train Loss=0.5470 | Val Loss=0.7324, Acc=0.9143 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:11:08,196 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9143)
+2026-07-03 19:13:26,351 [INFO] - Ep 74: Train Loss=0.5454 | Val Loss=0.7330, Acc=0.9145 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:13:26,514 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9145)
+2026-07-03 19:15:44,533 [INFO] - Ep 75: Train Loss=0.5431 | Val Loss=0.7288, Acc=0.9151 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:15:44,696 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9151)
+2026-07-03 19:18:02,669 [INFO] - Ep 76: Train Loss=0.5421 | Val Loss=0.7388, Acc=0.9099 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:20:20,768 [INFO] - Ep 77: Train Loss=0.5400 | Val Loss=0.7382, Acc=0.9131 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 19:22:38,779 [INFO] - Ep 78: Train Loss=0.5398 | Val Loss=0.7450, Acc=0.9110 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 19:24:56,824 [INFO] - Ep 79: Train Loss=0.5395 | Val Loss=0.7360, Acc=0.9142 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 19:27:14,721 [INFO] - Ep 80: Train Loss=0.5381 | Val Loss=0.7439, Acc=0.9122 | LR: 1.0e-02 | No-Impr: 4
+2026-07-03 19:27:14,944 [INFO] -   -> 💾 Checkpoint salvo na época 80!
+2026-07-03 19:27:14,945 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_80_summary.txt
+2026-07-03 19:29:32,922 [INFO] - Ep 81: Train Loss=0.5360 | Val Loss=0.7511, Acc=0.9095 | LR: 1.0e-02 | No-Impr: 5
+2026-07-03 19:31:51,029 [INFO] - Ep 82: Train Loss=0.5340 | Val Loss=0.7336, Acc=0.9162 | LR: 1.0e-02 | No-Impr: 6
+2026-07-03 19:31:51,193 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9162)
+2026-07-03 19:34:09,348 [INFO] - Ep 83: Train Loss=0.5337 | Val Loss=0.7548, Acc=0.9094 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:36:27,547 [INFO] - Ep 84: Train Loss=0.5342 | Val Loss=0.7556, Acc=0.9079 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 19:38:45,812 [INFO] - Ep 85: Train Loss=0.5334 | Val Loss=0.7292, Acc=0.9183 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 19:38:45,977 [INFO] -   -> Melhor modelo salvo! (Val Acc=0.9183)
+2026-07-03 19:41:04,057 [INFO] - Ep 86: Train Loss=0.5314 | Val Loss=0.7375, Acc=0.9151 | LR: 1.0e-02 | No-Impr: 0
+2026-07-03 19:43:22,108 [INFO] - Ep 87: Train Loss=0.5316 | Val Loss=0.7428, Acc=0.9127 | LR: 1.0e-02 | No-Impr: 1
+2026-07-03 19:45:40,125 [INFO] - Ep 88: Train Loss=0.5308 | Val Loss=0.7430, Acc=0.9140 | LR: 1.0e-02 | No-Impr: 2
+2026-07-03 19:47:58,141 [INFO] - Ep 89: Train Loss=0.5298 | Val Loss=0.7259, Acc=0.9173 | LR: 1.0e-02 | No-Impr: 3
+2026-07-03 19:50:16,138 [INFO] - Ep 90: Train Loss=0.5308 | Val Loss=0.7343, Acc=0.9179 | LR: 1.0e-02 | No-Impr: 4
+2026-07-03 19:50:16,361 [INFO] -   -> 💾 Checkpoint salvo na época 90!
+2026-07-03 19:50:16,362 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_90_summary.txt
+2026-07-03 19:52:34,364 [INFO] - Ep 91: Train Loss=0.5294 | Val Loss=0.7497, Acc=0.9128 | LR: 1.0e-02 | No-Impr: 5
+2026-07-03 19:54:52,521 [INFO] - Ep 92: Train Loss=0.5289 | Val Loss=0.7270, Acc=0.9163 | LR: 1.0e-02 | No-Impr: 6
+2026-07-03 19:57:10,495 [INFO] - Ep 93: Train Loss=0.5275 | Val Loss=0.7451, Acc=0.9115 | LR: 1.0e-02 | No-Impr: 7
+2026-07-03 19:59:28,509 [INFO] - Ep 94: Train Loss=0.5275 | Val Loss=0.7440, Acc=0.9104 | LR: 1.0e-02 | No-Impr: 8
+2026-07-03 20:01:46,622 [INFO] - Ep 95: Train Loss=0.5261 | Val Loss=0.7383, Acc=0.9153 | LR: 1.0e-02 | No-Impr: 9
+2026-07-03 20:04:04,690 [INFO] - Ep 96: Train Loss=0.5263 | Val Loss=0.7472, Acc=0.9112 | LR: 1.0e-02 | No-Impr: 10
+2026-07-03 20:06:22,784 [INFO] - Ep 97: Train Loss=0.5251 | Val Loss=0.7447, Acc=0.9121 | LR: 1.0e-02 | No-Impr: 11
+2026-07-03 20:08:40,728 [INFO] - Ep 98: Train Loss=0.5262 | Val Loss=0.7464, Acc=0.9109 | LR: 1.0e-02 | No-Impr: 12
+2026-07-03 20:10:58,871 [INFO] - Ep 99: Train Loss=0.5249 | Val Loss=0.7436, Acc=0.9121 | LR: 1.0e-02 | No-Impr: 13
+2026-07-03 20:13:16,991 [INFO] - Ep 100: Train Loss=0.5249 | Val Loss=0.7502, Acc=0.9106 | LR: 1.0e-02 | No-Impr: 14
+2026-07-03 20:13:17,213 [INFO] -   -> 💾 Checkpoint salvo na época 100!
+2026-07-03 20:13:17,213 [INFO] -   -> 📄 Relatório do checkpoint salvo em: outputs/cifar10_wrn28_8/run_06/results/reports/checkpoint_epoch_100_summary.txt
+2026-07-03 20:15:35,328 [INFO] - Ep 101: Train Loss=0.5254 | Val Loss=0.7486, Acc=0.9134 | LR: 1.0e-02 | No-Impr: 15
+2026-07-03 20:17:53,353 [INFO] - Ep 102: Train Loss=0.5240 | Val Loss=0.7326, Acc=0.9161 | LR: 1.0e-02 | No-Impr: 16
+2026-07-03 20:20:11,248 [INFO] - Ep 103: Train Loss=0.5237 | Val Loss=0.7368, Acc=0.9155 | LR: 1.0e-02 | No-Impr: 17
+2026-07-03 20:22:29,284 [INFO] - Ep 104: Train Loss=0.5241 | Val Loss=0.7248, Acc=0.9178 | LR: 1.0e-02 | No-Impr: 18
+2026-07-03 20:24:47,324 [INFO] - Ep 105: Train Loss=0.5231 | Val Loss=0.7319, Acc=0.9181 | LR: 1.0e-02 | No-Impr: 19
+2026-07-03 20:27:05,491 [INFO] - Ep 106: Train Loss=0.5234 | Val Loss=0.7370, Acc=0.9140 | LR: 1.0e-02 | No-Impr: 20
+2026-07-03 20:29:23,336 [INFO] - Ep 107: Train Loss=0.5212 | Val Loss=0.7518, Acc=0.9096 | LR: 1.0e-02 | No-Impr: 21
+2026-07-03 20:31:41,257 [INFO] - Ep 108: Train Loss=0.5236 | Val Loss=0.7454, Acc=0.9124 | LR: 1.0e-02 | No-Impr: 22
+2026-07-03 20:33:59,431 [INFO] - Ep 109: Train Loss=0.5221 | Val Loss=0.7323, Acc=0.9168 | LR: 1.0e-02 | No-Impr: 23
+2026-07-03 20:36:17,814 [INFO] - Ep 110: Train Loss=0.5220 | Val Loss=0.7450, Acc=0.9173 | LR: 1.0e-02 | No-Impr: 24
+2026-07-03 20:36:17,814 [INFO] - ============================================================
+2026-07-03 20:36:17,814 [INFO] - EARLY STOPPING: A acurácia de validação não melhora há 25 épocas.
+2026-07-03 20:36:17,814 [INFO] - Encerrando o treinamento.
+2026-07-03 20:36:17,814 [INFO] - ============================================================
+2026-07-03 20:36:17,814 [INFO] - ============================================================
+2026-07-03 20:36:17,814 [INFO] - FINALIZANDO: Executando avaliação final e salvando relatórios.
+2026-07-03 20:36:17,814 [INFO] - ============================================================
+2026-07-03 20:36:17,814 [INFO] - --- RELATÓRIO DE CRONOMETRAGEM ---
+2026-07-03 20:36:17,814 [INFO] - Início: 2026-07-03 16:22:05
+2026-07-03 20:36:17,814 [INFO] - Fim:    2026-07-03 20:36:17
+2026-07-03 20:36:17,814 [INFO] - Duração Total: 04:14:12
+2026-07-03 20:36:17,870 [INFO] - ✅ Melhor modelo restaurado para avaliação final.
+2026-07-03 20:36:35,653 [INFO] - 🎯 Acurácia Teste Final (CIFAR-10): 91.32%
+2026-07-03 20:36:35,654 [INFO] - ============================================================
+2026-07-03 20:36:35,654 [INFO] - 💾 Salvando resultados completos do treinamento...
+2026-07-03 20:36:35,654 [INFO] - ============================================================
+2026-07-03 20:36:36,758 [INFO] - ============================================================
+2026-07-03 20:36:36,758 [INFO] - 🗂️  RESUMO DOS ARQUIVOS SALVOS
+2026-07-03 20:36:36,758 [INFO] - ============================================================
+2026-07-03 20:36:36,758 [INFO] -   - Log completo do treino: outputs/cifar10_wrn28_8/run_06/training.log
+2026-07-03 20:36:36,758 [INFO] -   - Melhor modelo (.pth):   outputs/cifar10_wrn28_8/run_06/model/cifar10_model.pth
+2026-07-03 20:36:36,758 [INFO] -   - Relatórios (txt, html): outputs/cifar10_wrn28_8/run_06/results/reports
+2026-07-03 20:36:36,758 [INFO] -   - Gráficos (png):         outputs/cifar10_wrn28_8/run_06/results/plots
+2026-07-03 20:36:36,758 [INFO] - ============================================================

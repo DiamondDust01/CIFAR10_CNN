@@ -1,0 +1,30 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  SUMÁRIO DE PERFORMANCE - CIFAR-10                                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎯 RATING: ⭐⭐⭐⭐ BOM
+
+📊 ESTATÍSTICAS PRINCIPAIS:
+   • Acurácia Teste: 91.32%
+   • Acurácia Balanceada: 91.32%
+   • Macro F1-Score: 0.9133
+   • Weighted F1-Score: 0.9133
+
+⏱️  INFORMAÇÕES DE TEMPO:
+   • Início: 2026-07-03T16:22:05.188138
+   • Fim: 2026-07-03T20:36:17.814753
+   • Duração: 04:14:12
+   • Épocas: 109
+
+📈 DADOS:
+   • Total de Predições: 10000
+   • Número de Classes: 10
+   • Melhor Val Accuracy: 91.83%
+
+📂 ARQUIVOS GERADOS:
+   • Relatório de Texto: outputs/cifar10_wrn28_8/run_06/results/reports/final_report.txt
+   • Relatório HTML: outputs/cifar10_wrn28_8/run_06/results/reports/report.html
+   • Métricas JSON: outputs/cifar10_wrn28_8/run_06/results/reports/metrics.json
+   • Gráficos: outputs/cifar10_wrn28_8/run_06/results/plots
+
+✅ Sistema de gerenciamento de resultados ativado!
